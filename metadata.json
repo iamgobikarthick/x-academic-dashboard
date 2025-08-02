@@ -1,0 +1,5 @@
+{
+  "name": "Academic Performance Dashboard",
+  "description": "A comprehensive dashboard for administrators and teachers to visualize and analyze student academic performance data, featuring various charts and analytical components.",
+  "requestFramePermissions": []
+}
